@@ -17,4 +17,4 @@ clientSecret= yourClientSecret
 
 4 Create [IntelliJ Platform Plugin SDK] (https://www.jetbrains.com/idea/help/configuring-intellij-platform-plugin-sdk.html) with installed version of PyCharm Educational Edition and JDK 8 as Java SDK.
 
-5 Set created IntelliJ Platform Plugin SDK as Project Sdk. ([How to configure project SDK] (https://www.jetbrains.com/idea/help/configuring-global-project-and-module-sdks.html#d1278485e69))
+5 Set created IntelliJ Platform Plugin SDK as Project SDK. ([How to configure project SDK] (https://www.jetbrains.com/idea/help/configuring-global-project-and-module-sdks.html#d1278485e69))
